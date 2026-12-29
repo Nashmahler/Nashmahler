@@ -15,6 +15,7 @@ I pick a problem companies keep hiring people to solve, build it in about six ho
 - **[People Helpdesk](https://github.com/Nashmahler/people-helpdesk):** answers employee questions from the handbook in Slack, and hands anything sensitive to a person before the model ever sees it.
 - **[Account Research Agent](https://github.com/Nashmahler/account-research-agent):** what changed at a company this month and why it matters for outreach, with every claim quoted from its source.
 - **[Agent Answer Grader](https://github.com/Nashmahler/agent-answer-grader):** uses Claude to grade a support agent against a written policy, then measures the grader against my own hand labels.
+- **[Garage Log](https://github.com/Nashmahler/garage-log):** care updates for a collector-car storage shop, plus a monthly market watch where every sale price is quoted from its source before it reaches an owner.
 - **[Diligence Agent](https://github.com/Nashmahler/diligence-agent)** *(building now):* checks clean energy tax credit deals against a diligence checklist and shows the deal team what's missing.
 
 ## Why I do this
