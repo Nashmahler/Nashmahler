@@ -1,29 +1,32 @@
-# Nash Mahler
+# Hi, I'm Nash 👋
 
-### Building AI systems that are measured, verified, and actually used.
+I build AI tools that do real work for real teams, and I build them so people can trust what comes out.
 
-Operations professional and independent builder. I design, build, and test LLM-powered tools and workflow automation, with a focus on financial data and making AI output trustworthy.
+I didn't come up through a CS degree or a bootcamp. I studied business, spent my career in operations, and taught myself to build through action: first automations, then agents, then a full financial platform on live QuickBooks data. Most of it happens in the hours before and after work.
 
-## Featured Project
+The rule I hold every build to: **if the AI can't prove it, it doesn't ship it.** Every claim quotes its source, checked in code. Dates and math are done in code, not by the model. Anything that reaches a customer or an employee waits for a person to approve it.
 
-### [AI Infrastructure Intelligence Brief](https://github.com/Nashmahler/ai-infra-intel-brief)
-A daily AI agent that reads ~500 articles on compute, power, and data centers, ranks what matters, and published a short brief automatically each morning.
+## One build a week
 
-- **Verified, not just generated:** every claim must match a quote from its source, checked in code. If nothing can be verified, it publishes nothing.
-- **Measured:** built an eval on hand-labeled data and raised ranking accuracy from **75% → 90%**, holding at 90% on a held-out set.
-- **Production setup:** Python, Claude API, ran daily on GitHub Actions with **309 automated tests**. *(Paused to save API cost; past briefs are in the repo.)*
+I pick a problem companies keep hiring people to solve, build it in about six hours, and write up what worked and what broke. All of them are on the **[Weekly Builds page](https://nashmahler.github.io/builds)**. A few favorites:
 
-## Currently Building
+- **[Onboarding Agent](https://github.com/Nashmahler/onboarding-agent):** starts onboarding the moment an offer is accepted. Checklist with owners, a first-week plan the manager approves in Slack, Okta accounts set up and shut off on time.
+- **[Lead Router](https://github.com/Nashmahler/lead-router):** enriches and scores inbound demo requests, routes them to the right rep in Salesforce, and drafts a first email the rep approves.
+- **[People Helpdesk](https://github.com/Nashmahler/people-helpdesk):** answers employee questions from the handbook in Slack, and hands anything sensitive to a person before the model ever sees it.
+- **[Account Research Agent](https://github.com/Nashmahler/account-research-agent):** what changed at a company this month and why it matters for outreach, with every claim quoted from its source.
+- **[Agent Answer Grader](https://github.com/Nashmahler/agent-answer-grader):** uses Claude to grade a support agent against a written policy, then measures the grader against my own hand labels.
+- **[Diligence Agent](https://github.com/Nashmahler/diligence-agent)** *(building now):* checks clean energy tax credit deals against a diligence checklist and shows the deal team what's missing.
 
-**Verlient Financial**: an AI financial intelligence platform for accounting firms, built on live QuickBooks data with source-traced answers and 1,000+ automated tests. *(Private repository.)*
+## Why I do this
 
-## Stack
+What keeps me going is the version of myself a few years from now. I'd rather put in the early mornings now and get there than wait for permission to start.
 
-**AI:** Claude Code · Claude API · LLM evals · Prompt engineering · ChatGPT
-**Languages & frameworks:** Python · TypeScript · SQL · Next.js · React
-**Infrastructure:** Supabase (PostgreSQL) · Vercel · Cloudflare · GitHub Actions
-**Automation:** Zapier · Gumloop
+## Outside the code
 
-## Connect
+I'm a triathlete, so most days start with a swim, a bike or a run. I grew up in Florida and miss the beach, but Colorado's roads are hard to beat for cycling.
 
-[LinkedIn](https://www.linkedin.com/in/nash-mahler)
+## Tools I use most
+
+Claude Code · Claude API · Python · SQL · TypeScript · Next.js · Supabase · Vercel · GitHub Actions · Salesforce · Slack · n8n · Zapier
+
+**[LinkedIn](https://www.linkedin.com/in/nash-mahler)** · **[Weekly Builds](https://nashmahler.github.io/builds)**
