@@ -1,4 +1,4 @@
-# Hi, I'm Nash 👋
+# Hi, I'm Nash
 
 I build AI tools that do real work for real teams, and I build them so people can trust what comes out.
 
